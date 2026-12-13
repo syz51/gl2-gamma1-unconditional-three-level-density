@@ -1,0 +1,54 @@
+name = "gl2-gamma1-unconditional-three-level-density"
+version = "1.0.0"
+defaultTargets = [
+  "SolutionTrack1",
+  "SolutionTrack2A",
+  "SolutionWall",
+  "Headline",
+  "Solution",
+]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "FormalMath"
+
+[[lean_lib]]
+name = "OpenAI"
+
+[[lean_lib]]
+name = "Foundations"
+
+[[lean_lib]]
+name = "Gamma1Density"
+
+[[lean_lib]]
+name = "StatementTrack1"
+
+[[lean_lib]]
+name = "SolutionTrack1"
+
+[[lean_lib]]
+name = "StatementTrack2A"
+
+[[lean_lib]]
+name = "SolutionTrack2A"
+
+[[lean_lib]]
+name = "StatementWall"
+
+[[lean_lib]]
+name = "SolutionWall"
+
+[[lean_lib]]
+name = "Headline"
+
+[[lean_lib]]
+name = "Solution"

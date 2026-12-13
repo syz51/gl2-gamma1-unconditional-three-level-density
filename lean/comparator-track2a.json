@@ -1,0 +1,13 @@
+{
+  "challenge_module": "StatementTrack2A",
+  "solution_module": "SolutionTrack2A",
+  "theorem_names": [
+    "Gamma1Density.Paper.thm2_all_n_als_polytope"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

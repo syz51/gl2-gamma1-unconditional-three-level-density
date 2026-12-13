@@ -1,0 +1,13 @@
+{
+  "challenge_module": "StatementWall",
+  "solution_module": "SolutionWall",
+  "theorem_names": [
+    "Gamma1Density.Paper.thm3_near_diagonal_kernel_eval"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

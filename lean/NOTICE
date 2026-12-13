@@ -1,0 +1,80 @@
+gl2-gamma1-unconditional-three-level-density (`lean/`) — Third-Party Apache-2.0 Attribution Notice
+
+Original Lean 4 modules in this directory (`lean/Gamma1Density/`, `lean/Foundations/LibGL2Gamma1/`,
+`lean/Foundations/LibGL2/` except the third-party files listed below, `lean/Foundations/LibGL2/StepanovWeil/DischargeCore.lean`,
+and all top-level `Statement*.lean`, `Solution*.lean`, `Headline.lean`, `VerifyAxioms.lean`) are
+licensed under the MIT License (Copyright (c) 2026 Yizhe Sun; see `../LICENSE`).
+
+The following third-party prerequisite directories and files remain licensed under the Apache
+License, Version 2.0 (see `../LICENSE-APACHE`):
+
+================================================================================
+1. Anthropic `formal-math` (`zeta23` pure-ANT, `MV`, `LinAlg`, `Taper`, `Prelude`)
+================================================================================
+Repository: https://github.com/anthropics/formal-math
+Commits: `487d55985d80f85f6b749248c513ec43eae38336`, `6bb031d7ecd6f25331359cd20e5d4333f389da9b`
+Copyright (c) 2026 Anthropic, PBC. All rights reserved.
+Additional upstream notices under `lean/FormalMath/Zeta23/FromPNTPlus/`:
+  Copyright the PrimeNumberTheoremAnd contributors (Apache License 2.0);
+  Copyright (c) 2024 Michael Stoll. All rights reserved. (Apache License 2.0)
+License: Apache License, Version 2.0
+
+Directories included in this repository:
+- `lean/FormalMath/LinAlg/`
+- `lean/FormalMath/MV/`
+- `lean/FormalMath/Prelude/`
+- `lean/FormalMath/Taper/`
+- `lean/FormalMath/Zeta23/`
+
+================================================================================
+2. Axiom Math `RamanujanPetersson` (pure-Mathlib modular-form interface slice)
+================================================================================
+Repository: https://github.com/AxiomMath/RamanujanPetersson
+Commit: `dd91d581966c5c49e9b1221afe2530e326718dba`
+Copyright (c) 2026 Axiom Math. All rights reserved.
+License: Apache License, Version 2.0
+
+Directory included in this repository:
+- `lean/FormalMath/ModularForms/` (`Interface.lean` and minimal `Discriminant.lean` wrapper)
+
+================================================================================
+3. OpenAI `math` (`PrimeGaps` additive sieve & character error slice)
+================================================================================
+Repository: https://github.com/openai/math
+Commit: `3344da59991ed94f9ba711217b29c1d760badfa6`
+Copyright (c) 2026 OpenAI. All rights reserved.
+License: Apache License, Version 2.0
+
+Directory included in this repository:
+- `lean/OpenAI/PrimeGaps/`
+
+================================================================================
+4. Anthropic `fermats-last-theorem` (fundamental domain volume `π / 3`)
+================================================================================
+Repository: https://github.com/anthropics/fermats-last-theorem
+Commit: `6e837e75355538c7f80bab5b956861e86c4eacc2`
+Copyright (c) 2026 Anthropic, PBC. All rights reserved.
+License: Apache License, Version 2.0
+
+File included in this repository:
+- `lean/Foundations/LibGL2/FundamentalDomainVolume.lean`
+
+================================================================================
+5. `Goldbach-Proofs/binary-goldbach-chowla` (Stepanov–Harcos Weil Kloosterman bound)
+================================================================================
+Repository: https://github.com/Goldbach-Proofs/binary-goldbach-chowla
+Commit: `631ef17a1a11c6d78557cf7d6fc6f5f2a9eeae6e` (tag `v1.0.2`, originally adapted from
+`subfish-zhou/goldbach-lean` at commit `9d4c3a4010d42aedd9e7231bf94386019cfffccc`)
+Copyright (c) 2026 UyNewNas (subfish-zhou/goldbach-lean) and Goldbach-Proofs contributors.
+License: Apache License, Version 2.0
+
+Files included in this repository (excluding original MIT bridge `DischargeCore.lean`):
+- `lean/Foundations/LibGL2/StepanovWeil/AuxiliaryNonzero.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/CompleteKloosterman.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/HarcosCurveTrace.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/HarcosEuler.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/HarcosLPolynomial.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/HarcosMinpoly.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/HasseConstraints.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/PointCount.lean`
+- `lean/Foundations/LibGL2/StepanovWeil/PrimeWeil.lean`

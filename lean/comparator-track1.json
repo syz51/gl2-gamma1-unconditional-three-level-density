@@ -1,0 +1,14 @@
+{
+  "challenge_module": "StatementTrack1",
+  "solution_module": "SolutionTrack1",
+  "theorem_names": [
+    "Gamma1Density.Paper.thm1_one_level_density_sigma_three",
+    "Gamma1Density.Paper.prop_multi_divisor_parseval_and_shell_l2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

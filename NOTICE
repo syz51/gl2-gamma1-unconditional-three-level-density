@@ -1,0 +1,34 @@
+gl2-gamma1-unconditional-three-level-density
+Copyright (c) 2026 Yizhe Sun
+
+Original Lean 4 modules, verification scripts, and build tooling in this repository
+are licensed under the MIT License (see `LICENSE`). The manuscript under `paper/`
+is licensed under CC-BY-4.0.
+
+This repository includes third-party Lean 4 prerequisite libraries licensed under
+the Apache License, Version 2.0 (see `LICENSE-APACHE` and `lean/NOTICE` for full
+file-level provenance and copyright notices):
+
+1. `lean/FormalMath/LinAlg/`, `lean/FormalMath/MV/`, `lean/FormalMath/Prelude/`,
+   `lean/FormalMath/Taper/`, `lean/FormalMath/Zeta23/`:
+   Ported from `anthropics/formal-math` (Copyright 2026 Anthropic, PBC, Apache-2.0);
+   files under `lean/FormalMath/Zeta23/FromPNTPlus/` additionally retain upstream
+   Apache-2.0 copyright notices from the `PrimeNumberTheoremAnd` contributors and
+   Copyright (c) 2024 Michael Stoll.
+
+2. `lean/FormalMath/ModularForms/`:
+   Ported from `AxiomMath/RamanujanPetersson` (Copyright 2026 Axiom Math, Apache-2.0).
+
+3. `lean/OpenAI/PrimeGaps/`:
+   Ported from `openai/math` (Copyright 2026 OpenAI, Apache-2.0).
+
+4. `lean/Foundations/LibGL2/FundamentalDomainVolume.lean`:
+   Ported from `anthropics/fermats-last-theorem` (Copyright 2026 Anthropic, PBC, Apache-2.0).
+
+5. `lean/Foundations/LibGL2/StepanovWeil/` (files `AuxiliaryNonzero.lean`,
+   `CompleteKloosterman.lean`, `HarcosCurveTrace.lean`, `HarcosEuler.lean`,
+   `HarcosLPolynomial.lean`, `HarcosMinpoly.lean`, `HasseConstraints.lean`,
+   `PointCount.lean`, `PrimeWeil.lean`):
+   Ported from `Goldbach-Proofs/binary-goldbach-chowla` (originally adapted from
+   `subfish-zhou/goldbach-lean`; Copyright 2026 UyNewNas and Goldbach-Proofs
+   contributors, Apache-2.0).

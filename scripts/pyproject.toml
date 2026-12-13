@@ -1,0 +1,7 @@
+[project]
+name = "gl2-gamma1-unconditional-three-level-density-verify"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = [
+    "python-flint>=0.7.0",
+]

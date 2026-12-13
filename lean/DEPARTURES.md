@@ -1,0 +1,22 @@
+# Statement Departures and Modeling Conventions (`lean/DEPARTURES.md`)
+
+This file audits every modeling choice separating the prose statements in [`paper/gl2-gamma1-unconditional-three-level-density.pdf`](../paper/gl2-gamma1-unconditional-three-level-density.pdf) from the machine-checked Lean 4 statements in [`Headline.lean`](Headline.lean) and [`StatementTrack1.lean`](StatementTrack1.lean)–[`StatementWall.lean`](StatementWall.lean).
+
+## Bucket A — Equivalent Mathlib Representation Choices (Zero Mathematical Weakening)
+
+1. **Test function parameterized directly by its compactly supported Fourier transform `ψ = Φ̂` (`Theorem 1.1`):**
+   The manuscript states the one-level density for an even test function whose Fourier transform `ψ` lies in `C_c²(ℝ)` with `supp(ψ) ⊆ [−σ, σ]`. In Lean 4 (`thm1_one_level_density_sigma_three`), `ψ : ℝ → ℂ` itself is taken as the input (`ContDiff ℝ 2 ψ`, `HasCompactSupport ψ`, even, real-valued, supported in `[−σ, σ]`), and the zero weight is written directly as the raw Bochner integral `∫ v : ℝ, ψ v * Complex.exp ((ρ.1 - 1 / 2) * (Real.log Q * v))`, which equals `Φ(γ_f log Q / (2π))` for `ρ = 1/2 + i γ_f` (and extends analytically off the critical line without assuming RH).
+2. **Infinite multiplicity-weighted zero sum via Mathlib `tsum` and `analyticOrderAt` (`Theorem 1.1`):**
+   Rather than introducing a custom zero-counting wrapper, the sum over all zeros of the completed standard `L`-function `completedLStdGamma1` is written directly as Mathlib's `∑' ρ : {ρ : ℂ // completedLStdGamma1 q _ f.1 ρ = 0}, ((analyticOrderAt ... ρ.1).toNat : ℂ) * ...`, with absolute convergence established unconditionally from the zero-Deligne Landau local zero-count bound (`Table B.4`).
+3. **Orthogonal normalized Hecke-newform basis quantified explicitly over `nebentypusSubmodule q (k : ℤ) χ` (`Theorems 1.1 & 1.2`):**
+   Mathlib does not bundle a canonical choice of Hecke eigenbasis of `S_k(Γ₁(q), χ)` into a single global typeclass. Theorems 1.1 and 1.2 (and the specialization witness in `Headline.lean`) therefore quantify universally over *any* finite index type `ι Q q χ` and *any* spanning, pairwise Petersson-orthogonal, first-coefficient-normalized basis `b Q q χ : ι Q q χ → nebentypusSubmodule q (k : ℤ) χ` (with each basis element satisfying `IsNebentypusHeckeNewform q (k : ℤ) χ` in Theorem 1.1). Because the harmonic Petersson trace is basis-invariant, this formulation is equivalent to fixing the canonical newform basis; note that constructing such a global eigenbasis in Mathlib is not needed for the proof, and `IsNebentypusHeckeNewform` bundles the standard Atkin–Lehner–Li Fricke pseudo-eigenvalue identity `frickeOpGamma1 q k f.1 = w_f • conjCuspFormGamma1 f.1` (`w_f ≠ 0`) that holds for every classical newform of primitive nebentypus `χ mod q` (Atkin–Li 1978).
+4. **General bounded dyadic level weights `c_W / Q² ≤ W Q q ≤ C_W / Q²` (`Theorem 1.1`):**
+   The Lean 4 theorem proves the statement valid for *every* dyadic weight sequence `W : ℕ → ℕ → ℝ` bounded above and below by `c_W / Q² ≤ W Q q ≤ C_W / Q²` on `Finset.Ico Q (2 * Q)` (requiring zero smoothness of `W`).
+5. **All-`n` bilinear off-diagonal decay stated directly as `Filter.Tendsto ... (nhds 0)` (`Theorem 1.2`):**
+   Both the manuscript and Lean 4 state Theorem 1.2 directly as the unconditional `Filter.Tendsto ... atTop (nhds 0)` of the harmonic bilinear off-diagonal Hecke sum over disjoint dyadic shells `S_M ⊆ [M₀, 2 M₀)` and `S_N ⊆ [N₀, 2 N₀)` for all `k ≥ 2`, all `n ≥ 1`, all `σ ∈ R_n^{ALS}`, and all bipartitions `A ⊔ B = univ`. Full `n`-level zero-density assembly from the bilinear off-diagonal decay is standard combinatorics and is not claimed as part of Theorem 1.2.
+6. **Near-diagonal kernel evaluation (`Theorem 1.3`) vs. heuristic wall discussion (`Remark 5.2`):**
+   Theorem 1.3 in both the manuscript and Lean 4 (`thm3_near_diagonal_kernel_eval`) states exclusively the exact prime (`ℓ + 1`) and prime-square (`0`) evaluations of `A_{M, N}(0; c)` for primes `ℓ ∤ M N (M - N)`. The local `ζ(1 − s) / ζ(2 − 2s)` Euler factorization, Weber–Schafheitlin `s = 0` cancellation, and `ζ(2 − 2s)⁻¹` non-continuability wall are kept honestly as a heuristic remark (`Remark 5.2`) rather than promoted to numbered theorem sub-claims.
+
+## Bucket B — Avoidable Statement Weakenings or Unexported Bounds
+
+None (**Bucket B = 0**). Every numbered theorem and proposition in the manuscript is proved end-to-end from standard Mathlib definitions with zero `sorry`, zero custom axioms, and zero unformalized analytic hypotheses.

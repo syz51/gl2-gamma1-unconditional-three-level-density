@@ -1,0 +1,23 @@
+{
+  "title": "Unconditional Harmonic Unitary One-Level Density to (−3, 3) and All-n Bilinear Off-Diagonal Decay for Dyadic-Level Γ₁(q) Cusp Forms via Reduced-Fraction Parseval and the Additive Large Sieve",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Sun, Yizhe",
+      "orcid": "0009-0005-6505-5461"
+    }
+  ],
+  "keywords": [
+    "analytic number theory",
+    "modular forms",
+    "one-level density",
+    "low-lying zeros",
+    "additive large sieve",
+    "Petersson trace formula",
+    "Lean 4",
+    "formal verification"
+  ],
+  "description": "We prove unconditionally—without the Riemann Hypothesis, the Generalized Riemann Hypothesis, or Deligne's Ramanujan–Petersson bound—that for every integer weight k ≥ 2, the harmonically weighted one-level density of low-lying zeros of holomorphic Γ₁(q) Hecke newforms, averaged over primitive nebentypus characters χ modulo dyadic levels q ∈ [Q, 2Q), converges to the Katz–Sarnak unitary limit for every even real-valued test function whose Fourier transform lies in C² with compact support inside (−3, 3). The proof regroups the Petersson Kloosterman–Bessel off-diagonal sum by reduced fractions y/q' with q' = r q, applies exact multi-divisor character orthogonality on (ℤ/q'ℤ)× to obtain a divisor-free uniform dyadic-shell ℓ² bound L₂(W, Q') ≤ 2 Σ |W(q)|², and separates the Bessel kernel via the log-free Montgomery–Vaughan additive large sieve and a Hecke s-continued weight-2 Petersson formula. The same mechanism yields unconditional all-level (n ≥ 1) bilinear off-diagonal decay on the additive-large-sieve polytope {2 Σ σⱼ − max σᵢ strictly less than 3} for all k ≥ 2, while an exact evaluation of the h = 0 near-diagonal twisted Kloosterman kernel yielding ℓ + 1 at primes ℓ ∤ M N (M − N) and 0 at prime squares ℓ² highlights a heuristic ζ(2 − 2s)⁻¹ non-continuability wall beyond the unitary pair-correlation diagonal. Every numbered theorem and proposition is formally verified end-to-end from standard Mathlib definitions in Lean 4 across five independent kernels in three programming languages, accompanied by a 65- and 95-digit FLINT/Arb numerical verification suite."
+}
