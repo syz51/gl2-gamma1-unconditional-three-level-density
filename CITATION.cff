@@ -3,6 +3,7 @@ message: "If you use this manuscript, Lean 4 formalization, or verification suit
 type: software
 title: "Unconditional Harmonic Unitary One-Level Density to (−3, 3) and All-n Bilinear Off-Diagonal Decay for Dyadic-Level Γ₁(q) Cusp Forms via Reduced-Fraction Parseval and the Additive Large Sieve"
 version: "1.0.0"
+doi: 10.5281/zenodo.25174205
 date-released: "2026-12-14"
 license: MIT
 repository-code: "https://github.com/syz51/gl2-gamma1-unconditional-three-level-density"
