@@ -60,8 +60,8 @@ lake env lean VerifyAxioms.lean
 
 The author is an independent researcher who built and ran the AI-assisted research and formal-verification workflow (Gemini 4 Neon via Antigravity) and takes sole responsibility for this release and its verification pipeline. Large-language-model agents carried out the mathematical derivations, literature and primary-source checks, Lean 4 formalization, Python/FLINT verification scripts, LaTeX manuscript drafting, and isolated adversarial referee audits. The author did not independently hand-verify every mathematical proof step on paper; instead, mathematical soundness rests on end-to-end machine checking of every numbered result directly from standard Mathlib definitions across five independent Lean 4 kernels in three programming languages, whose exact theorem statements can be audited directly in the companion Lean 4 specification files (`lean/Headline.lean` and `lean/Statement*.lean`).
 
-## License
+## License & Third-Party Attributions
 
-- **Original Lean 4 formalization, scripts, and tooling:** MIT License ([`LICENSE`](LICENSE)).
+- **Original Lean 4 formalization (`89` original `.lean` files), scripts, and tooling:** MIT License ([`LICENSE`](LICENSE)).
 - **Manuscript (`paper/`):** CC-BY-4.0 ([`LICENSE`](LICENSE)).
-- **Third-party Lean 4 prerequisites (`lean/FormalMath/`, `lean/OpenAI/`, `lean/Foundations/LibGL2/FundamentalDomainVolume.lean`, and `lean/Foundations/LibGL2/StepanovWeil/` except `DischargeCore.lean`):** Apache License 2.0 ([`NOTICE`](NOTICE), [`lean/NOTICE`](lean/NOTICE), [`LICENSE-APACHE`](LICENSE-APACHE)).
+- **Third-party Lean 4 prerequisites (`110` ported `.lean` files, `199` total under `lean/`, located in `lean/FormalMath/`, `lean/OpenAI/`, `lean/Foundations/LibGL2/FundamentalDomainVolume.lean`, and `lean/Foundations/LibGL2/StepanovWeil/` except `DischargeCore.lean`):** Apache License 2.0 ([`NOTICE`](NOTICE), [`lean/NOTICE`](lean/NOTICE), [`LICENSE-APACHE`](LICENSE-APACHE)), with full commit-level attribution to `anthropics/formal-math`, `PrimeNumberTheoremAnd` (`AlexKontorovich/PrimeNumberTheoremAnd`, via `lean/FormalMath/Zeta23/FromPNTPlus/`), `AxiomMath/RamanujanPetersson`, `openai/math` (`3344da59`, Apache-2.0), `anthropics/fermats-last-theorem`, and `Goldbach-Proofs/binary-goldbach-chowla` (originally adapted from `subfish-zhou/goldbach-lean`).
