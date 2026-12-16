@@ -1,6 +1,6 @@
 # Primary-Source Verification Log (`REFERENCES.md`)
 
-Every bibliographic entry in [`paper/references.bib`](paper/references.bib) was checked directly against primary sources, Crossref metadata, and arXiv (`math.NT`) on 2026-12-14 (UTC).
+Every bibliographic entry in [`paper/references.bib`](paper/references.bib) was checked directly against primary sources, Crossref metadata, and arXiv (`math.NT`) on 2026-12-14 (UTC), with the `v1.0.1` Weil/Kloosterman citation update (`Bombieri1974`, `Schmidt1976`, `Harcos2015`) verified on 2026-12-16 (UTC).
 
 ## 3-Channel Prior-Art Sweep Summary (2026-12-14 UTC)
 
@@ -24,8 +24,10 @@ Every bibliographic entry in [`paper/references.bib`](paper/references.bib) was 
 | `IwaniecLi2007` | H. Iwaniec and X. Li, *The orthogonality of Hecke eigenvalues*, Compositio Math. **143** (2007), no. 3, 541–565 (`10.1112/S0010437X07002679`). Crossref verified. | Nebentypus Petersson trace formula framework. |
 | `MontgomeryVaughan1974` | H. L. Montgomery and R. C. Vaughan, *Hilbert's inequality*, J. London Math. Soc. **s2-8** (1974), no. 1, 73–82 (`10.1112/jlms/s2-8.1.73`). Crossref verified. | Classical additive large sieve (formalized in Table B). |
 | `AtkinLi1978` | A. O. L. Atkin and W.-C. W. Li, *Twists of newforms and pseudo-eigenvalues of* $W$-*operators*, Invent. Math. **48** (1978), no. 3, 221–243 (`10.1007/BF01390245`). Crossref verified. | Oldform vanishing for primitive nebentypus characters (formalized in Table B). |
-| `Weil1948` | A. Weil, *On some exponential sums*, Proc. Nat. Acad. Sci. U.S.A. **34** (1948), no. 5, 204–207 (`10.1073/pnas.34.5.204`). Crossref verified. | Kloosterman sum bound (formalized via Stepanov's elementary method in Table B). |
-| `Stepanov1972` | S. A. Stepanov, *An elementary proof of the Hasse–Weil theorem for hyperelliptic curves*, J. Number Theory **4** (1972), no. 2, 118–143 (`10.1016/0022-314X(72)90059-5`). Crossref verified. | Elementary polynomial method behind the formalized Weil bound in Table B. |
+| `Weil1948` | A. Weil, *On some exponential sums*, Proc. Nat. Acad. Sci. U.S.A. **34** (1948), no. 5, 204–207 (`10.1073/pnas.34.5.204`). Crossref verified. | Kloosterman sum bound (formalized via the elementary Stepanov–Harcos method in Table B). |
+| `Bombieri1974` | E. Bombieri, *Counting points on curves over finite fields* (Exposé 430, d'après S. A. Stepanov), Séminaire Bourbaki 1972/73, Lecture Notes in Math. **383**, Springer (1974), 234–241 (`10.1007/BFb0057311`). Crossref verified. | Extension of Stepanov's elementary polynomial method to general and Artin–Schreier curves / exponential sums (Table B.1). |
+| `Schmidt1976` | W. M. Schmidt, *Equations over Finite Fields: An Elementary Approach*, Lecture Notes in Math. **536**, Springer (1976) (`10.1007/BFb0080437`). Crossref verified. | Monograph treatment of Stepanov's elementary method for Kloosterman and exponential sums (Table B.1). |
+| `Harcos2015` | G. Harcos, *Weil's bound for Kloosterman sums*, expository notes, Alfréd Rényi Institute of Mathematics (2015), `https://www.renyi.hu/~gharcos/weil.pdf`. Primary PDF verified. | Self-contained elementary Stepanov–Harcos proof followed by `lean/Foundations/LibGL2/StepanovWeil/` (`known_stepanov_harcos_weil`, Table B.1). |
 | `CarneiroChirreMilinovich2022` | E. Carneiro, A. Chirre, and M. B. Milinovich, *Hilbert spaces and low-lying zeros of* $L$-*functions*, Adv. Math. **410** (2022), 108748 (`10.1016/j.aim.2022.108748`). Crossref verified. | Context for conditional central non-vanishing applications. |
 | `Iwaniec1997` | H. Iwaniec, *Topics in Classical Automorphic Forms*, AMS GSM **17** (1997) (`10.1090/gsm/017`). Crossref verified. | Standard reference for Hecke $s$-continuation of weight-2 Petersson trace formula. |
 | `IwaniecKowalski2004` | H. Iwaniec and E. Kowalski, *Analytic Number Theory*, AMS Colloq. Publ. **53** (2004) (`10.1090/coll/053`). Crossref verified. | Standard reference for explicit formulas and analytic conductor normalizations. |
