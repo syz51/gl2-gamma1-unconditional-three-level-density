@@ -1,11 +1,12 @@
 [![5-Kernel Lean 4 Verification](https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/actions/workflows/verify.yml/badge.svg)](https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/actions/workflows/verify.yml)
 [![FLINT & PDF](https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/actions/workflows/verify-paper-flint.yml/badge.svg)](https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/actions/workflows/verify-paper-flint.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174205.svg)](https://doi.org/10.5281/zenodo.25174205)
+[![Hexagon](https://img.shields.io/badge/Hexagon-2612.02860-0969da.svg)](https://hexagonmath.org/2612.02860)
 [![License: MIT / CC-BY-4.0 / Apache-2.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0%20%2F%20Apache--2.0-blue.svg)](LICENSE)
 
 # Unconditional Harmonic Unitary One-Level Density to $(-3, 3)$ and All-*n* Bilinear Off-Diagonal Decay for Dyadic-Level $\Gamma_1(q)$ Cusp Forms via Reduced-Fraction Parseval and the Additive Large Sieve
 
-**[Read the Paper (PDF)](paper/gl2-gamma1-unconditional-three-level-density.pdf)** · [Yizhe Sun](https://orcid.org/0009-0005-6505-5461) (2026)
+**[Read the Paper (PDF)](paper/gl2-gamma1-unconditional-three-level-density.pdf)** · **Hexagon:** [hexagon:2612.02860](https://hexagonmath.org/2612.02860) · [Release `v1.0.1`](https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/releases/tag/v1.0.1) · [Yizhe Sun](https://orcid.org/0009-0005-6505-5461) (2026)
 
 This repository contains the LaTeX source, end-to-end Mathlib-closed Lean 4 formalization (`leanprover/lean4:v4.36.0`, verified across five independent Lean kernels in three languages — start with [`lean/Headline.lean`](lean/Headline.lean) or [`lean/StatementTrack1.lean`](lean/StatementTrack1.lean)), and 65- and 95-digit FLINT/Arb numerical verification suite.
 
